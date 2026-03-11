@@ -1,0 +1,17 @@
+{
+  "projeto": "MCP Chat",
+  "versão": "0.1.0",
+  "tecnologias": [
+    "Python",
+    "Model Context Protocol",
+    "Claude API",
+    "FastMCP"
+  ],
+  "funcionalidades": {
+    "leitura_documentos": true,
+    "edição_via_ia": true,
+    "formatos_suportados": [".txt", ".md", ".csv", ".json"],
+    "interface_chat": "CLI"
+  },
+  "exemplo_uso": "Peça para a IA ler este JSON e explicar a estrutura"
+}

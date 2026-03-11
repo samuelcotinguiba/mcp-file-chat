@@ -1,0 +1,13 @@
+Este é um arquivo de texto simples.
+
+Você pode colocar qualquer conteúdo aqui:
+- Anotações
+- Dados
+- Listas
+- Informações importantes
+
+A IA pode ler e modificar este conteúdo através do chat.
+
+Teste pedindo:
+"Leia o arquivo dados.txt"
+"Adicione uma nova linha ao arquivo dados.txt"

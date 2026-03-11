@@ -1,0 +1,80 @@
+[project]
+name = "mcp-chat"
+version = "0.1.0"
+description = "A CLI chat client using Claude with Model Context Protocol (MCP) support for document interaction"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Your Name", email = "your.email@example.com" },
+]
+keywords = ["mcp", "model-context-protocol", "claude", "ai", "cli", "chat", "anthropic", "documents"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Communications :: Chat",
+    "Topic :: Text Processing",
+]
+dependencies = [
+    "anthropic>=0.51.0",
+    "mcp[cli]>=1.8.0",
+    "prompt-toolkit>=3.0.51",
+    "python-dotenv>=1.1.0",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/yourusername/mcp-chat"
+"Bug Reports" = "https://github.com/yourusername/mcp-chat/issues"
+"Source" = "https://github.com/yourusername/mcp-chat"
+"Documentation" = "https://modelcontextprotocol.io/"
+"Anthropic" = "https://www.anthropic.com/"
+"FastMCP" = "https://github.com/jlowin/fastmcp"
+
+[project.optional-dependencies]
+development = [
+    "pytest>=7.0",
+    "black>=23.0",
+    "isort>=5.0",
+    "mypy>=1.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[dependency-groups]
+dev = [
+    "pytest>=7.0",
+    "black>=23.0",
+    "isort>=5.0",
+    "mypy>=1.0",
+]
+
+[tool.black]
+line-length = 88
+target-version = ["py311"]
+
+[tool.isort]
+profile = "black"
+line_length = 88
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["core*"]
+exclude = ["documents*", "*.egg-info*"]
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+exclude = [
+    "__pycache__",
+    ".venv",
+]
