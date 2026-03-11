@@ -37,8 +37,8 @@ python main.py
 ## Comandos disponíveis
 
 - `python main.py` - Cliente CLI interativo
-- `python mcp_server.py` - Servidor MCP de documentos
-- `python mcp_client.py` - Cliente MCP básico
+- `mcp dev mcp_server.py` - Servidor MCP de documentos
+- `uv run mcp_client.py` - Cliente MCP básico
 
 ## Desenvolvimeto com uv
 
